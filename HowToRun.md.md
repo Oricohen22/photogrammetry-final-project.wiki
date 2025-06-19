@@ -14,3 +14,6 @@ Follow these steps to process the dataset with COLMAP:
 colmap automatic_reconstructor \
   --workspace_path project \
   --image_path project/images
+
+The reconstruction results will be saved in the `project` folder.
+
